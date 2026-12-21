@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Ecomblade",
+    "url": "https://api.ecomblade.com/api/v1/usage",
+    "status": 403,
+    "note": "keys: type,title,status,detail,instance,error_code",
+    "observed_sgt": "2026-12-21T15:00:30+08:00"
+  },
+  {
+    "name": "OmkarLZ",
+    "url": "https://lazada-scraper.omkar.cloud/products/category?category=laptops&country=sg&page=1",
+    "status": 401,
+    "note": "keys: code,message",
+    "observed_sgt": "2026-12-21T15:00:31+08:00"
+  },
+  {
+    "name": "OmkarSH",
+    "url": "https://shopee-scraper.omkar.cloud/products/trending?country=sg",
+    "status": 401,
+    "note": "keys: code,message",
+    "observed_sgt": "2026-12-21T15:00:31+08:00"
+  }
+]

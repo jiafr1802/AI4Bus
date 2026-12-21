@@ -1,0 +1,85 @@
+{
+  "mode": "vendor_documentation_only",
+  "checked": "2026-12-21T06:59:30+00:00",
+  "sources": {
+    "lz_cat": {
+      "url": "https://www.omkar.cloud/tools/lazada-scraper/category-products",
+      "n": 40,
+      "price": 40,
+      "sold_count": 17,
+      "monthly_sold": 0,
+      "sold_equal_zero": 0,
+      "children": 0,
+      "currency": "SGD",
+      "declared_n": 7946
+    },
+    "sh_hot": {
+      "url": "https://www.omkar.cloud/tools/shopee-scraper/trending-products",
+      "n": 25,
+      "price": 23,
+      "sold_count": 0,
+      "monthly_sold": 0,
+      "sold_equal_zero": 0,
+      "children": 0,
+      "currency": null,
+      "declared_n": 97
+    },
+    "sh_deal": {
+      "url": "https://www.omkar.cloud/tools/shopee-scraper/flash-sale-deals",
+      "n": 50,
+      "price": 50,
+      "sold_count": 50,
+      "monthly_sold": 0,
+      "sold_equal_zero": 0,
+      "children": 0,
+      "currency": null,
+      "declared_n": null
+    },
+    "sh_tree": {
+      "url": "https://www.omkar.cloud/tools/shopee-scraper/categories",
+      "n": 27,
+      "price": 0,
+      "sold_count": 0,
+      "monthly_sold": 0,
+      "sold_equal_zero": 0,
+      "children": 233,
+      "currency": null,
+      "declared_n": 27
+    }
+  },
+  "ecomblade": {
+    "version": "2026-12-18.1",
+    "platforms": {
+      "lazada/products/search": {
+        "free": false,
+        "credits": 2,
+        "maxItems": 20
+      },
+      "shopee/products/search": {
+        "free": true,
+        "credits": 2,
+        "maxItems": 20
+      },
+      "tiktok/products/search": {
+        "free": false,
+        "credits": 2,
+        "maxItems": 20
+      },
+      "lazada/products/category": {
+        "free": false,
+        "credits": 2,
+        "maxItems": 20
+      },
+      "shopee/products/category": {
+        "free": false,
+        "credits": 2,
+        "maxItems": 20
+      },
+      "tiktok/products/category": {
+        "free": false,
+        "credits": 2,
+        "maxItems": 20
+      }
+    }
+  }
+}

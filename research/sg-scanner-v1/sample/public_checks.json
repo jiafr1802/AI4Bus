@@ -1,0 +1,48 @@
+{
+  "shopee": {
+    "source": "https://shopee.sg/top_products?catId=SG_BITL0_3%3Atop_sold&sortBy=0",
+    "access": "2026-12-21",
+    "method": "public search snapshot QA",
+    "n": 30,
+    "min": 257,
+    "max": 7846,
+    "med": 557,
+    "monthly_ge1000": 8,
+    "sum_diagnostic": 35397,
+    "matched": [
+      {
+        "i": 1,
+        "monthly": 7846,
+        "price": 6.79,
+        "shopId": "167068287",
+        "itemId": "2589354905"
+      },
+      {
+        "i": 2,
+        "monthly": 4642,
+        "price": 7.19,
+        "shopId": "167068287",
+        "itemId": "23474419913"
+      }
+    ],
+    "probe_empty_urls": [
+      "https://shopee.sg/top_products?catId=SG_BITL0_200%3Atop_sold",
+      "https://shopee.sg/top_products?catId=SG_BITL0_120%3Atop_sold"
+    ]
+  },
+  "findniche": {
+    "source": "https://findniche.com/tiktok/trending-products-sg",
+    "access": "2026-12-21",
+    "method": "public search snapshot QA",
+    "as_of": "2026-12-01",
+    "n": 10,
+    "abnormalPrice": 3,
+    "ttl_equals_weekly": 8,
+    "first": [
+      1,
+      124900,
+      "7.95K",
+      "7.95K"
+    ]
+  }
+}

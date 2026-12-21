@@ -1,0 +1,54 @@
+[
+  {
+    "board": "A01",
+    "item_id": "3515864164",
+    "observed_sgt": "2026-12-21T15:03:10+08:00",
+    "url": "https://www.lazada.sg/products/pdp-i3515864164-s23205509166.html",
+    "status": 200,
+    "has_item_id": true,
+    "has_sku_id": true,
+    "window": false,
+    "sold_count_labels": 0,
+    "contains_title": true,
+    "gate": false
+  },
+  {
+    "board": "A13",
+    "item_id": "301094902",
+    "observed_sgt": "2026-12-21T15:03:13+08:00",
+    "url": "https://www.lazada.sg/products/pdp-i301094902-s527116270.html",
+    "status": 200,
+    "has_item_id": true,
+    "has_sku_id": true,
+    "window": false,
+    "sold_count_labels": 0,
+    "contains_title": true,
+    "gate": false
+  },
+  {
+    "board": "A14",
+    "item_id": "304182549",
+    "observed_sgt": "2026-12-21T15:03:16+08:00",
+    "url": "https://www.lazada.sg/products/pdp-i304182549-s538352952.html",
+    "status": 200,
+    "has_item_id": true,
+    "has_sku_id": true,
+    "window": false,
+    "sold_count_labels": 0,
+    "contains_title": true,
+    "gate": false
+  },
+  {
+    "board": "A28",
+    "item_id": "3595964128",
+    "observed_sgt": "2026-12-21T15:03:19+08:00",
+    "url": "https://www.lazada.sg/products/pdp-i3595964128-s124790516433.html",
+    "status": 200,
+    "has_item_id": true,
+    "has_sku_id": true,
+    "window": false,
+    "sold_count_labels": 0,
+    "contains_title": true,
+    "gate": false
+  }
+]

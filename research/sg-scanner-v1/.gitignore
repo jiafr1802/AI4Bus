@@ -1,0 +1,4 @@
+*-sg-*/
+.env*
+*.html
+__pycache__/
